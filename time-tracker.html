@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nový Time Tracker</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <div id="timer-bar">
+        <input type="text" id="description" placeholder="Čo práve robíte?">
+        <select id="project">
+            <option value="Development" data-color="#4caf50">Development</option>
+            <option value="Design" data-color="#2196f3">Design</option>
+            <option value="Meeting" data-color="#ff9800">Meeting</option>
+            <option value="Research" data-color="#9c27b0">Research</option>
+        </select>
+        <button id="timer-button">Start</button>
+        <div id="timer-display">00:00:00</div>
+    </div>
+    
+    <div id="records-container">
+        <!-- Records will be rendered here by JavaScript -->
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
